@@ -1,0 +1,52 @@
+.button {
+  width: 101px;
+  height: 64px;
+  border: none;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+
+  /* tugma "bortib chiqqan" (bo'rtib turgan) effekt uchun soya */
+  box-shadow:
+    0 4px 0 rgba(0, 0, 0, 0.18),
+    0 6px 10px rgba(0, 0, 0, 0.28);
+}
+
+.button:hover {
+  filter: brightness(1.06);
+}
+
+.button:active {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.18),
+    0 2px 4px rgba(0, 0, 0, 0.28);
+}
+
+/* Raqamlar va amallar (7,8,9,4,5,6,+,1,2,3,-,.,0,/,x) */
+.default {
+  background-color: rgba(234, 227, 220, 1);
+  color: rgba(36, 45, 68, 1);
+}
+
+/* DEL va RESET */
+.secondary {
+  background-color: rgba(100, 113, 152, 1);
+  color: rgba(234, 227, 220, 1);
+}
+
+/* Teng (=) */
+.equals {
+  background-color: rgba(208, 63, 47, 1);
+  color: rgba(234, 227, 220, 1);
+}
+
+/* RESET tugmasi kabi kengroq tugma */
+.wide {
+  width: 227px;
+}

@@ -1,0 +1,52 @@
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.themeBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.themeLabel {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: rgba(234, 227, 220, 0.6);
+}
+
+.numbers {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(234, 227, 220, 0.8);
+}
+
+.toggle {
+  width: 46px;
+  height: 22px;
+  border-radius: 999px;
+  background-color: rgba(24, 31, 51, 1);
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+.toggleDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: rgba(208, 63, 47, 1);
+}
